@@ -10,6 +10,7 @@ A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and X
 - Admin dashboard, product creation/deletion and order status management
 - Responsive storefront and persistent light/dark theme toggle
 - MySQL migrations and sample catalogue seeder
+- SQL database backup for quick database setup
 
 ## Requirements
 - XAMPP with PHP 8.2+ and MySQL
@@ -46,6 +47,48 @@ A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and X
    C:\xampp\php\php.exe artisan migrate --seed
    ```
 8. Open `http://localhost/Stationery-Store-main/Stationery-Store-main/public/`
+
+## Database Backup and Import
+
+The repository includes an SQL database backup file:
+
+- **Backup File:** `stationary_hub_bd.sql`
+- **Database Name:** `stationery_hub_bd`
+- **Database System:** MySQL
+
+You can use this backup to restore the database instead of creating all the tables and sample records manually.
+
+### Import the Database
+
+1. Start Apache and MySQL from the XAMPP Control Panel.
+2. Open phpMyAdmin at `http://localhost/phpmyadmin`.
+3. Create a new database named `stationery_hub_bd` using `utf8mb4_unicode_ci`.
+4. Select the newly created database.
+5. Navigate to the **Import** tab.
+6. Click **Choose File** and select `stationary_hub_bd.sql` from the project repository.
+7. Keep the format as **SQL** and click **Import** (or **Go**).
+8. After successful import, the database tables and records will be available.
+
+**Important:** If you import the SQL backup, do not run `php artisan migrate --seed` again unless you specifically need to run new migrations or seed data. The backup may already contain the tables and sample records.
+
+### Database Configuration
+
+Make sure the `.env` file contains the correct database configuration:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=stationery_hub_bd
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+After updating the database configuration, run:
+
+```bat
+php artisan config:clear
+```
 
 ## Admin login
 - Email: `admin@stationeryhub.local`
