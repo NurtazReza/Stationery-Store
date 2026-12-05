@@ -36,8 +36,8 @@ class DatabaseSeeder extends Seeder
     'image'=>null,'is_featured'=>in_array($name,['Classic Kraft Notebook','Pastel Grid Journal','Watercolour Set 12 Colours'])
    ]);
   }
-  User::firstOrCreate(['email'=>'admin@stationaryhub.local'],[
-   'name'=>'Store Administrator','password'=>'password','role'=>'admin'
+  User::firstOrCreate(['email'=>'admin@stationeryhub.local'],[
+   'name'=>'Store Administrator','password'=>'avada kedavra','role'=>'admin'
   ]);
  }
 }

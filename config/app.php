@@ -1,6 +1,6 @@
 <?php
 return [
-    'name' => env('APP_NAME', 'Stationary Hub BD'),
+    'name' => env('APP_NAME', 'Stationery Hub BD'),
     'env' => env('APP_ENV', 'production'),
     'debug' => (bool) env('APP_DEBUG', false),
     'url' => env('APP_URL', 'http://localhost'),

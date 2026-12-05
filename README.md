@@ -1,4 +1,4 @@
-# Stationary Hub BD
+# Stationery Hub BD
 
 A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and XAMPP on Windows.
 
@@ -17,10 +17,10 @@ A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and X
 - Apache `mod_rewrite` enabled
 
 ## Install on XAMPP
-1. Extract this folder to `C:\xampp\htdocs\stationary-hub-bd`.
+1. Extract this folder to `C:\xampp\htdocs\stationery-hub-bd`.
 2. Start Apache and MySQL in XAMPP.
-3. Open phpMyAdmin at `http://localhost/phpmyadmin` and create a database named `stationary_hub_bd` using `utf8mb4_unicode_ci`.
-4. Open Command Prompt in `C:\xampp\htdocs\stationary-hub-bd`.
+3. Open phpMyAdmin at `http://localhost/phpmyadmin` and create a database named `stationery_hub_bd` using `utf8mb4_unicode_ci`.
+4. Open Command Prompt in `C:\xampp\htdocs\stationery-hub-bd`.
 5. Run:
    ```bat
    composer install
@@ -28,12 +28,12 @@ A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and X
    ```
 6. Edit `.env` and confirm:
    ```env
-   APP_NAME="Stationary Hub BD"
-   APP_URL=http://localhost/stationary-hub-bd/public
+   APP_NAME="Stationery Hub BD"
+   APP_URL=http://localhost/stationery-hub-bd/public
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
    DB_PORT=3306
-   DB_DATABASE=stationary_hub_bd
+   DB_DATABASE=stationery_hub_bd
    DB_USERNAME=root
    DB_PASSWORD=
    SESSION_DRIVER=file
@@ -45,16 +45,16 @@ A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and X
    C:\xampp\php\php.exe artisan key:generate
    C:\xampp\php\php.exe artisan migrate --seed
    ```
-8. Open `http://localhost/Stationary-Store-main/Stationary-Store-main/public/`
+8. Open `http://localhost/Stationery-Store-main/Stationery-Store-main/public/`
 
 ## Admin login
-- Email: `admin@stationaryhub.local`
+- Email: `admin@stationeryhub.local`
 - Password: `avada kedavra`
 
 **Immediately change the seeded admin password before using this on any network or production server.** This is a local-development starter, not a production deployment.
 
 ## Cleaner localhost URL (optional)
-To use `http://stationary-hub-bd.test` without `/public`, configure an Apache VirtualHost with `DocumentRoot "C:/xampp/htdocs/stationary-hub-bd/public"`, enable `mod_rewrite`, add `AllowOverride All`, and add `127.0.0.1 stationary-hub-bd.test` to the Windows hosts file. Restart Apache. Set `APP_URL=http://stationary-hub-bd.test` in `.env`.
+To use `http://stationery-hub-bd.test` without `/public`, configure an Apache VirtualHost with `DocumentRoot "C:/xampp/htdocs/stationery-hub-bd/public"`, enable `mod_rewrite`, add `AllowOverride All`, and add `127.0.0.1 stationery-hub-bd.test` to the Windows hosts file. Restart Apache. Set `APP_URL=http://stationery-hub-bd.test` in `.env`.
 
 ## Notes
 - This archive contains the application source, not Laravel's `vendor` dependencies. `composer install` downloads those dependencies.

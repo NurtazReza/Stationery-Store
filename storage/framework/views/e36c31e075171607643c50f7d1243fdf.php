@@ -20,52 +20,43 @@
         <span class="auth-doodle">✳</span>
     </div>
 
-    <form class="auth-card"
-          method="POST"
-          action="<?php echo e(route('login.store')); ?>">
+    <form class="auth-card" method="POST" action="<?php echo e(route('login.store')); ?>">
 
         <?php echo csrf_field(); ?>
 
         <h2>Sign in</h2>
 
         <p class="muted">
-            Welcome back to Stationary Hub BD.
+            Welcome back to Stationery Hub BD.
         </p>
 
         <label>
             Email address
-            <input type="email"
-                   name="email"
-                   value="<?php echo e(old('email')); ?>"
-                   required
-                   autofocus>
+            <input type="email" name="email" value="<?php echo e(old('email')); ?>" required autofocus>
         </label>
 
         <label>
             Password
 
             <div class="password-input-wrap" style="position: relative; margin-top: 7px;">
-                <input type="password"
-                       name="password"
-                       required
-                       autocomplete="current-password"
-                       style="width: 100%; padding-right: 48px;">
+                <input type="password" name="password" required autocomplete="current-password"
+                    style="width: 100%; padding-right: 48px;">
 
-                <button type="button" class="password-toggle"
-                        aria-label="Show password"
-                        aria-pressed="false"
-                        style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; padding: 5px; color: inherit;">
+                <button type="button" class="password-toggle" aria-label="Show password" aria-pressed="false"
+                    style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; padding: 5px; color: inherit;">
 
-                    <svg data-eye-open viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8">
-                        <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
-                        <circle cx="12" cy="12" r="3"/>
+                    <svg data-eye-open viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                        stroke-width="1.8">
+                        <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" />
+                        <circle cx="12" cy="12" r="3" />
                     </svg>
 
-                    <svg data-eye-closed viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" style="display: none;">
-                        <path d="m3 3 18 18"/>
-                        <path d="M10.6 10.6a2 2 0 0 0 2.8 2.8"/>
-                        <path d="M9.9 5.2A11 11 0 0 1 12 5c6.5 0 10 7 10 7a15 15 0 0 1-3 3.8"/>
-                        <path d="M6.6 6.6C3.5 8.4 2 12 2 12s3.5 7 10 7a10 10 0 0 0 4-.8"/>
+                    <svg data-eye-closed viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                        stroke-width="1.8" style="display: none;">
+                        <path d="m3 3 18 18" />
+                        <path d="M10.6 10.6a2 2 0 0 0 2.8 2.8" />
+                        <path d="M9.9 5.2A11 11 0 0 1 12 5c6.5 0 10 7 10 7a15 15 0 0 1-3 3.8" />
+                        <path d="M6.6 6.6C3.5 8.4 2 12 2 12s3.5 7 10 7a10 10 0 0 0 4-.8" />
                     </svg>
 
                 </button>

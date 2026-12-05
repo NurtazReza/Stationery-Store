@@ -1,7 +1,7 @@
 {
-  "name": "stationary-hub-bd/store",
+  "name": "stationery-hub-bd/store",
   "type": "project",
-  "description": "Stationary Hub BD - Laravel stationery e-commerce",
+  "description": "Stationery Hub BD - Laravel stationery e-commerce",
   "keywords": ["laravel", "ecommerce", "stationery"],
   "license": "MIT",
   "require": {

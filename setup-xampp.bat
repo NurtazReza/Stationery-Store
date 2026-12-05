@@ -8,7 +8,7 @@ if not exist .env copy .env.example .env
 C:\xampp\php\php.exe artisan key:generate
 C:\xampp\php\php.exe artisan migrate --seed
 echo.
-echo Done. Open http://localhost/stationary-hub-bd/public
+echo Done. Open http://localhost/stationery-hub-bd/public
 pause
 exit /b 0
 :fail
