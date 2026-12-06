@@ -52,7 +52,7 @@ A fresh Laravel 11 stationery e-commerce starter built for PHP 8.2+, MySQL and X
 
 The repository includes an SQL database backup file:
 
-- **Backup File:** `stationary_hub_bd.sql`
+- **Backup File:** `stationery_hub_bd.sql`
 - **Database Name:** `stationery_hub_bd`
 - **Database System:** MySQL
 
@@ -65,7 +65,7 @@ You can use this backup to restore the database instead of creating all the tabl
 3. Create a new database named `stationery_hub_bd` using `utf8mb4_unicode_ci`.
 4. Select the newly created database.
 5. Navigate to the **Import** tab.
-6. Click **Choose File** and select `stationary_hub_bd.sql` from the project repository.
+6. Click **Choose File** and select `stationery_hub_bd.sql` from the project repository.
 7. Keep the format as **SQL** and click **Import** (or **Go**).
 8. After successful import, the database tables and records will be available.
 
